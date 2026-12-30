@@ -53,7 +53,7 @@ export default function CheckoutPage() {
 
   // Calculate fees
   const selectedZone = zones.find((z: any) => z.id === selectedZoneId);
-  const deliveryFee = orderType === 'DELIVERY' ? Number(selectedZone?.deliveryFee || 60) : 0;
+  const deliveryFee = orderType === 'DELIVERY' ? Number(selectedZone?.deliveryCharge || 60) : 0;
   const tax = subtotal * 0.05;
   const grandTotal = Math.max(0, subtotal + tax + deliveryFee - discountAmount);
 
@@ -232,7 +232,7 @@ export default function CheckoutPage() {
                       <option value="">-- Select Your Area / Zone --</option>
                       {zones.map((z: any) => (
                         <option key={z.id} value={z.id}>
-                          {z.name} (৳{Number(z.deliveryFee)} Fee • ~{z.estimatedMinutes || 35} mins)
+                          {z.name} (৳{Number(z.deliveryCharge)} Fee • ~{z.estimatedMinutes || 35} mins)
                         </option>
                       ))}
                     </select>
