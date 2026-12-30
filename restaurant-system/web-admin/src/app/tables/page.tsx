@@ -76,7 +76,7 @@ export default function TablesPage() {
                     Token: {table.qrToken?.slice(0, 8)}...
                   </span>
                   <a
-                    href={`http://localhost:5000/api/v1/tables/${table.id}/qr`}
+                    href={`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api/v1'}/tables/${table.id}/qr`}
                     target="_blank"
                     rel="noreferrer"
                     className="p-1.5 text-slate-600 hover:text-orange-600 hover:bg-orange-50 rounded-lg transition-colors"
