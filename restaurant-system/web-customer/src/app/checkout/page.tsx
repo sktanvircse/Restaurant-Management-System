@@ -52,7 +52,7 @@ export default function CheckoutPage() {
   });
 
   // Calculate fees
-  const selectedZone = zones.find((z: any) => z.id === selectedZoneId);
+  const selectedZone = zones.find((z: any) => z.id === Number(selectedZoneId));
   const deliveryFee = orderType === 'DELIVERY' ? Number(selectedZone?.deliveryCharge || 60) : 0;
   const tax = subtotal * 0.05;
   const grandTotal = Math.max(0, subtotal + tax + deliveryFee - discountAmount);
