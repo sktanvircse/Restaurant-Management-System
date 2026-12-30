@@ -29,6 +29,18 @@
 
 </div>
 
+## 🌐 Live Demo
+
+- 🍛 **Customer Website:** https://spice-garden-customer.vercel.app
+- 🖥️ **Admin / POS / Kitchen:** https://spice-garden-admin.vercel.app
+- ⚙️ **Backend API:** https://spice-garden-api-kp1w.onrender.com/health
+
+Demo login (Admin): `superadmin@spicegarden.com` / `Password123!`
+
+> Note: hosted on free tiers (Vercel + Render + TiDB Cloud), so the first load after inactivity may take about a minute while the backend wakes up.
+
+---
+
 ## 🌟 Key Highlights
 
 - **Single Source of Truth**: **ONE** MySQL database + **ONE** Express.js REST API + Socket.IO server powering 4 diverse clients (Admin desktop, Touch POS, Kitchen KDS, Web Consumers, Waiter/Chef/Rider mobile apps).
