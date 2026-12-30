@@ -163,7 +163,7 @@ export default function DeliveryPage() {
                 {zones.map((z: any) => (
                   <tr key={z.id} className="hover:bg-gray-50">
                     <td className="p-4 font-semibold text-gray-900">{z.name}</td>
-                    <td className="p-4 font-bold text-indigo-600">৳{Number(z.deliveryFee).toFixed(2)}</td>
+                    <td className="p-4 font-bold text-indigo-600">৳{Number(z.deliveryCharge).toFixed(2)}</td>
                     <td className="p-4 text-gray-600">{z.estimatedMinutes || 30} mins</td>
                     <td className="p-4 text-gray-600">৳{Number(z.minOrderAmount || 0).toFixed(2)}</td>
                     <td className="p-4">
